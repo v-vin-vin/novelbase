@@ -1,0 +1,2 @@
+# novelbase
+Visual Novel Database
